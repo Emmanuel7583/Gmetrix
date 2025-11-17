@@ -1,0 +1,2 @@
+SELECT productid
+FROM Production.ProductCostHistory

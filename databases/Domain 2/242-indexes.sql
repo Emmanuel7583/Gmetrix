@@ -1,0 +1,1 @@
+CREATE INDEX ndx_CustomerID on BikeRepairs (CustomerID)

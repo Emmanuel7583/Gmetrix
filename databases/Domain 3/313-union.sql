@@ -1,0 +1,3 @@
+SELECT businessentityid from sales.salesperson
+
+SELECT businessentityid from humanresources.employee
